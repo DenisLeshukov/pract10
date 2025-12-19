@@ -1,0 +1,7 @@
+﻿  Pract_10.cpp
+C:\Users\Leshu\Desktop\Pract_10_sys-main\Pract_10.cpp(14,27): warning C4018: <=: несоответствие типов со знаком и без знака
+C:\Users\Leshu\Desktop\Pract_10_sys-main\Pract_10.cpp(27,27): warning C4018: <=: несоответствие типов со знаком и без знака
+C:\Users\Leshu\Desktop\Pract_10_sys-main\Pract_10.cpp(43,32): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+C:\Users\Leshu\Desktop\Pract_10_sys-main\Pract_10.cpp(72,17): warning C4101: si: неиспользованная локальная переменная
+  LINK : не найден или не выполнена сборка C:\Users\Leshu\Desktop\Pract_10_sys-main\x64\Debug\Pract_10.exe при последней инкрементной компоновке; выполняется полная компоновка
+  Pract_10.vcxproj -> C:\Users\Leshu\Desktop\Pract_10_sys-main\x64\Debug\Pract_10.exe
